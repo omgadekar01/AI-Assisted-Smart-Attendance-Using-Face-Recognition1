@@ -119,7 +119,7 @@ function speakResponse(text) {
     synth.cancel();
     
     // Clean text for speech
-    const cleanText = text.replace(/<[^>]*>/g, '').replace(/[🎤🎧📊📈💬]/g, '').trim();
+    const cleanText = text.replace(/<[^>]*>/g, '').trim();
     
     const utterance = new SpeechSynthesisUtterance(cleanText);
     utterance.rate = 0.95;
